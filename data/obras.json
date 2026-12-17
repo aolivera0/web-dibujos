@@ -1,0 +1,477 @@
+{
+  "portada": {
+    "principal": "Joker",
+    "laterales": [
+      "HenrryCavill",
+      "monja"
+    ]
+  },
+  "obras": [
+    {
+      "id": "HenrryCavill",
+      "titulo": "Henry Cavill",
+      "tecnica": "grafito",
+      "tamano": "A4",
+      "anio": "2022",
+      "disponible": true,
+      "alt": "Retrato realista a grafito de Henry Cavill",
+      "imagen": {
+        "chico": "imagenes/web/HenrryCavill-720.webp",
+        "ancho": 720,
+        "alto": 960,
+        "grande": "imagenes/web/HenrryCavill-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Joker",
+      "titulo": "El Joker",
+      "tecnica": "grafito",
+      "tamano": "A4",
+      "anio": "2024",
+      "disponible": true,
+      "alt": "Retrato a grafito del Joker con el rostro surcado de sombras",
+      "imagen": {
+        "chico": "imagenes/web/Joker-720.webp",
+        "ancho": 720,
+        "alto": 1080,
+        "grande": "imagenes/web/Joker-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "chavo",
+      "titulo": "El Chavo del 8",
+      "tecnica": "grafito",
+      "tamano": "A4",
+      "anio": "2022",
+      "disponible": true,
+      "alt": "Retrato a grafito de El Chavo del 8 con su gorra",
+      "imagen": {
+        "chico": "imagenes/web/chavo-720.webp",
+        "ancho": 720,
+        "alto": 1008,
+        "grande": "imagenes/web/chavo-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "ElizabethOlsen",
+      "titulo": "Elizabeth Olsen",
+      "tecnica": "grafito",
+      "tamano": "A4",
+      "anio": "2023",
+      "disponible": true,
+      "alt": "Retrato a grafito de Elizabeth Olsen",
+      "imagen": {
+        "chico": "imagenes/web/ElizabethOlsen-720.webp",
+        "ancho": 720,
+        "alto": 960,
+        "grande": "imagenes/web/ElizabethOlsen-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Caballo",
+      "titulo": "Caballo",
+      "tecnica": "grafito",
+      "tamano": "A4",
+      "anio": "2022",
+      "disponible": true,
+      "alt": "Cabeza de caballo de perfil a grafito",
+      "imagen": {
+        "chico": "imagenes/web/Caballo-720.webp",
+        "ancho": 720,
+        "alto": 514,
+        "grande": "imagenes/web/Caballo-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "EmmaStone",
+      "titulo": "Emma Stone",
+      "tecnica": "grafito",
+      "tamano": "A4",
+      "anio": "2022",
+      "disponible": true,
+      "alt": "Retrato a grafito de Emma Stone con la mano en la mejilla",
+      "imagen": {
+        "chico": "imagenes/web/EmmaStone-720.webp",
+        "ancho": 720,
+        "alto": 960,
+        "grande": "imagenes/web/EmmaStone-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "AngelinaJolie",
+      "titulo": "Angelina Jolie",
+      "tecnica": "grafito",
+      "tamano": "A4",
+      "anio": "2022",
+      "disponible": true,
+      "alt": "Retrato a grafito de Angelina Jolie con el pelo suelto",
+      "imagen": {
+        "chico": "imagenes/web/AngelinaJolie-720.webp",
+        "ancho": 720,
+        "alto": 1018,
+        "grande": "imagenes/web/AngelinaJolie-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Pajarraco",
+      "titulo": "Pajarraco",
+      "tecnica": "boligrafo",
+      "tamano": "A5",
+      "anio": "2023",
+      "disponible": true,
+      "alt": "Médico de la peste con sombrero de copa y guadaña, en bolígrafo azul",
+      "imagen": {
+        "chico": "imagenes/web/Pajarraco-720.webp",
+        "ancho": 720,
+        "alto": 720,
+        "grande": "imagenes/web/Pajarraco-1400.webp",
+        "anchoGrande": 1203
+      }
+    },
+    {
+      "id": "monja",
+      "titulo": "Monja",
+      "tecnica": "boligrafo",
+      "tamano": "A4",
+      "anio": "2023",
+      "disponible": false,
+      "alt": "Monja esquelética con cuernos y aureola, en tinta negra",
+      "imagen": {
+        "chico": "imagenes/web/monja-720.webp",
+        "ancho": 720,
+        "alto": 960,
+        "grande": "imagenes/web/monja-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Mani",
+      "titulo": "Mani",
+      "tecnica": "boligrafo",
+      "tamano": "A4",
+      "anio": "2024",
+      "disponible": false,
+      "alt": "Gato acostado dibujado en bolígrafo azul",
+      "imagen": {
+        "chico": "imagenes/web/Mani-720.webp",
+        "ancho": 720,
+        "alto": 576,
+        "grande": "imagenes/web/Mani-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Pajarraco-2",
+      "titulo": "Pajarraco 2",
+      "tecnica": "boligrafo",
+      "tamano": "A5",
+      "anio": "2024",
+      "disponible": true,
+      "alt": "Médico de la peste con máscara de pájaro, en tinta negra",
+      "imagen": {
+        "chico": "imagenes/web/Pajarraco-2-720.webp",
+        "ancho": 720,
+        "alto": 900,
+        "grande": "imagenes/web/Pajarraco-2-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "MuerteAzuk",
+      "titulo": "Muerte Azuk",
+      "tecnica": "boligrafo",
+      "tamano": "",
+      "anio": "2024",
+      "disponible": true,
+      "alt": "Figura cornuda y encapuchada con calavera, en bolígrafo azul",
+      "imagen": {
+        "chico": "imagenes/web/MuerteAzuk-720.webp",
+        "ancho": 720,
+        "alto": 899,
+        "grande": "imagenes/web/MuerteAzuk-1400.webp",
+        "anchoGrande": 1019
+      }
+    },
+    {
+      "id": "MrBean",
+      "titulo": "Mr. Bean",
+      "tecnica": "boligrafo",
+      "tamano": "A4",
+      "anio": "2023",
+      "disponible": true,
+      "alt": "Mr. Bean con la boca abierta, en bolígrafo azul",
+      "imagen": {
+        "chico": "imagenes/web/MrBean-720.webp",
+        "ancho": 720,
+        "alto": 960,
+        "grande": "imagenes/web/MrBean-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Jack",
+      "titulo": "Jack",
+      "tecnica": "boligrafo",
+      "tamano": "A5",
+      "anio": "2024",
+      "disponible": true,
+      "alt": "Jack Skellington de medio cuerpo, en tinta",
+      "imagen": {
+        "chico": "imagenes/web/Jack-720.webp",
+        "ancho": 720,
+        "alto": 901,
+        "grande": "imagenes/web/Jack-1400.webp",
+        "anchoGrande": 913
+      }
+    },
+    {
+      "id": "JamesR",
+      "titulo": "James Rodríguez",
+      "tecnica": "boligrafo",
+      "tamano": "A4",
+      "anio": "2022",
+      "disponible": true,
+      "alt": "James Rodríguez sonriendo, en bolígrafo azul",
+      "imagen": {
+        "chico": "imagenes/web/JamesR-720.webp",
+        "ancho": 720,
+        "alto": 1018,
+        "grande": "imagenes/web/JamesR-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Mujer-muerte",
+      "titulo": "Mujer muerte",
+      "tecnica": "boligrafo",
+      "tamano": "A5",
+      "anio": "2023",
+      "disponible": false,
+      "alt": "Mujer con cuernos y rostro de calavera, en tinta negra",
+      "imagen": {
+        "chico": "imagenes/web/Mujer-muerte-720.webp",
+        "ancho": 720,
+        "alto": 1080,
+        "grande": "imagenes/web/Mujer-muerte-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Venom",
+      "titulo": "Venom",
+      "tecnica": "boligrafo",
+      "tamano": "A5",
+      "anio": "2023",
+      "disponible": true,
+      "alt": "Venom con la lengua fuera, en tinta negra",
+      "imagen": {
+        "chico": "imagenes/web/Venom-720.webp",
+        "ancho": 720,
+        "alto": 900,
+        "grande": "imagenes/web/Venom-1400.webp",
+        "anchoGrande": 1031
+      }
+    },
+    {
+      "id": "LuchoDiaz",
+      "titulo": "Lucho Díaz",
+      "tecnica": "boligrafo",
+      "tamano": "A4",
+      "anio": "2024",
+      "disponible": true,
+      "alt": "Perfil de Luis Díaz, en bolígrafo azul",
+      "imagen": {
+        "chico": "imagenes/web/LuchoDiaz-720.webp",
+        "ancho": 720,
+        "alto": 900,
+        "grande": "imagenes/web/LuchoDiaz-1400.webp",
+        "anchoGrande": 1400
+      }
+    },
+    {
+      "id": "Hunter",
+      "titulo": "Hunter",
+      "tecnica": "boligrafo",
+      "tamano": "A5",
+      "anio": "2023",
+      "disponible": true,
+      "alt": "Fantasma de sonrisa afilada, en tinta",
+      "imagen": {
+        "chico": "imagenes/web/Hunter-720.webp",
+        "ancho": 720,
+        "alto": 720,
+        "grande": "imagenes/web/Hunter-1400.webp",
+        "anchoGrande": 1046
+      }
+    },
+    {
+      "id": "MichaelMyers",
+      "titulo": "Michael Myers",
+      "tecnica": "boligrafo",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "Máscara de Michael Myers emergiendo de la oscuridad",
+      "imagen": {
+        "chico": "imagenes/web/MichaelMyers-720.webp",
+        "ancho": 720,
+        "alto": 960,
+        "grande": "imagenes/web/MichaelMyers-1400.webp",
+        "anchoGrande": 1156
+      }
+    },
+    {
+      "id": "Torturado",
+      "titulo": "Torturado",
+      "tecnica": "boligrafo",
+      "tamano": "A5",
+      "anio": "2023",
+      "disponible": true,
+      "alt": "Cabeza enmascarada y atada con correas, en tinta negra",
+      "imagen": {
+        "chico": "imagenes/web/Torturado-720.webp",
+        "ancho": 720,
+        "alto": 900,
+        "grande": "imagenes/web/Torturado-1400.webp",
+        "anchoGrande": 1124
+      }
+    },
+    {
+      "id": "DamaOscura",
+      "titulo": "Dama Oscura",
+      "tecnica": "boligrafo",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "Figura velada de rostro cadavérico, en tinta",
+      "imagen": {
+        "chico": "imagenes/web/DamaOscura-720.webp",
+        "ancho": 720,
+        "alto": 900,
+        "grande": "imagenes/web/DamaOscura-1400.webp",
+        "anchoGrande": 1132
+      }
+    },
+    {
+      "id": "Desamparado",
+      "titulo": "Desamparado",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "2024",
+      "disponible": true,
+      "alt": "Esqueleto con armadura y maza de púas",
+      "imagen": {
+        "chico": "imagenes/web/Desamparado-720.webp",
+        "ancho": 720,
+        "alto": 1090
+      }
+    },
+    {
+      "id": "Chukcy",
+      "titulo": "Chucky",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "Rostro cosido de Chucky en primer plano",
+      "imagen": {
+        "chico": "imagenes/web/Chukcy-720.webp",
+        "ancho": 720,
+        "alto": 576
+      }
+    },
+    {
+      "id": "La-monja",
+      "titulo": "La monja",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "La monja de rostro pálido sobre fondo oscuro",
+      "imagen": {
+        "chico": "imagenes/web/La-monja-720.webp",
+        "ancho": 720,
+        "alto": 576
+      }
+    },
+    {
+      "id": "Scream",
+      "titulo": "Scream",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "Ghostface con cuchillo en la oscuridad",
+      "imagen": {
+        "chico": "imagenes/web/Scream-720.webp",
+        "ancho": 720,
+        "alto": 899
+      }
+    },
+    {
+      "id": "Anabell",
+      "titulo": "Annabelle",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "La muñeca Annabelle sobre fondo gris",
+      "imagen": {
+        "chico": "imagenes/web/Anabell-720.webp",
+        "ancho": 720,
+        "alto": 901
+      }
+    },
+    {
+      "id": "Pennywise",
+      "titulo": "Pennywise",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "Pennywise sonriendo con la cara manchada",
+      "imagen": {
+        "chico": "imagenes/web/Pennywise-720.webp",
+        "ancho": 720,
+        "alto": 960
+      }
+    },
+    {
+      "id": "Jigsaw",
+      "titulo": "Jigsaw",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "El muñeco de Saw con traje y pajarita",
+      "imagen": {
+        "chico": "imagenes/web/Jigsaw-720.webp",
+        "ancho": 720,
+        "alto": 1080
+      }
+    },
+    {
+      "id": "Openheimer",
+      "titulo": "Oppenheimer",
+      "tecnica": "digital",
+      "tamano": "",
+      "anio": "",
+      "disponible": true,
+      "alt": "Silueta de Oppenheimer con sombrero",
+      "imagen": {
+        "chico": "imagenes/web/Openheimer-720.webp",
+        "ancho": 720,
+        "alto": 900,
+        "grande": "imagenes/web/Openheimer-1400.webp",
+        "anchoGrande": 1113
+      }
+    }
+  ]
+}

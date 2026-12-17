@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T02:30:19+00:00",
+  "title": "Design System: Angel Olivera · Dibujos",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta de grabado",
+        "canonical": "#0d0d0d",
+        "tonalRamp": [
+          "#1f1f1f",
+          "#333333",
+          "#4a4a4a",
+          "#636363",
+          "#7e7e7e",
+          "#9c9c9c",
+          "#c4c4c4",
+          "#efefef"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel de estampa",
+        "canonical": "#f3f3f1",
+        "tonalRamp": [
+          "#1f1f1f",
+          "#333333",
+          "#4a4a4a",
+          "#636363",
+          "#7e7e7e",
+          "#9c9c9c",
+          "#c4c4c4",
+          "#efefef"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Grafito",
+        "canonical": "#5c5c5c",
+        "tonalRamp": [
+          "#1f1f1f",
+          "#333333",
+          "#4a4a4a",
+          "#636363",
+          "#7e7e7e",
+          "#9c9c9c",
+          "#c4c4c4",
+          "#efefef"
+        ]
+      },
+      "paper-dim": {
+        "role": "neutral",
+        "displayName": "Papel apagado",
+        "canonical": "#b6b6b3",
+        "tonalRamp": [
+          "#1f1f1f",
+          "#333333",
+          "#4a4a4a",
+          "#636363",
+          "#7e7e7e",
+          "#9c9c9c",
+          "#c4c4c4",
+          "#efefef"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Filete",
+        "canonical": "rgba(243, 243, 241, 0.18)",
+        "tonalRamp": [
+          "#1f1f1f",
+          "#333333",
+          "#4a4a4a",
+          "#636363",
+          "#7e7e7e",
+          "#9c9c9c",
+          "#c4c4c4",
+          "#efefef"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nombre apilado en el bloque del inicio, con #carve."
+      },
+      "display-stacked": {
+        "displayName": "Display apilado",
+        "purpose": "Nombre del inicio por debajo de 860px."
+      },
+      "colophon": {
+        "displayName": "Colofón",
+        "purpose": "Nombre de una línea en el pie."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de sección tallados."
+      },
+      "headline-mobile": {
+        "displayName": "Headline móvil",
+        "purpose": "Títulos de sección por debajo de 760px."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Precio grande en COP."
+      },
+      "sheet-letter": {
+        "displayName": "Letra de hoja",
+        "purpose": "A5/A4/A3 en las hojas de tamaño, con #carve-soft."
+      },
+      "menu": {
+        "displayName": "Menú",
+        "purpose": "Enlaces del menú móvil, tallados."
+      },
+      "counter": {
+        "displayName": "Contador",
+        "purpose": "Contador del visor."
+      },
+      "step": {
+        "displayName": "Paso",
+        "purpose": "Números de los pasos de comisión."
+      },
+      "brand": {
+        "displayName": "Marca",
+        "purpose": "A. Olivera en la cabecera."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Texto de todos los tacos."
+      },
+      "lead-hero": {
+        "displayName": "Lead del inicio",
+        "purpose": "Línea de oficio en el bloque del inicio."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Entrada de cada sección."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido."
+      },
+      "input": {
+        "displayName": "Input",
+        "purpose": "Texto de los campos del formulario."
+      },
+      "note": {
+        "displayName": "Nota",
+        "purpose": "Nota de precios en grafito."
+      },
+      "price-usd": {
+        "displayName": "Precio USD",
+        "purpose": "Precio en dólares bajo el COP."
+      },
+      "sheet-price": {
+        "displayName": "Precio de hoja",
+        "purpose": "Precio dentro de cada hoja de tamaño."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navegación, filtros, redes, colofón, COP."
+      },
+      "label-sm": {
+        "displayName": "Label pequeño",
+        "purpose": "Etiquetas de campo y selector de idioma."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Técnica · tamaño · año, términos de ficha, sellos, metadatos del visor."
+      },
+      "inscription-hero": {
+        "displayName": "Inscripción del inicio",
+        "purpose": "Título a lápiz bajo el Joker."
+      },
+      "inscription-viewer": {
+        "displayName": "Inscripción del visor",
+        "purpose": "Título a lápiz en el visor."
+      },
+      "inscription-title": {
+        "displayName": "Título de inscripción",
+        "purpose": "Título de cada estampa de la hoja de pruebas, sin cortes."
+      },
+      "inscription": {
+        "displayName": "Inscription",
+        "purpose": "Título de estampa a 901–1200px y en estampas laterales del inicio; rótulo de tamaños; mensaje del formulario."
+      },
+      "inscription-sm": {
+        "displayName": "Inscripción pequeña",
+        "purpose": "Título de estampa por debajo de 600px."
+      },
+      "inscription-sign": {
+        "displayName": "Firma",
+        "purpose": "Firma y estado a lápiz; título de estampa bajo 420px."
+      },
+      "inscription-sign-sm": {
+        "displayName": "Firma pequeña",
+        "purpose": "Firma y estado por debajo de 420px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "proof-rest",
+        "value": "0 1px 2px rgba(13,13,13,0.22), 0 14px 30px -14px rgba(13,13,13,0.5)",
+        "purpose": "Estampa en reposo sobre papel."
+      },
+      {
+        "name": "proof-lift",
+        "value": "0 2px 4px rgba(13,13,13,0.18), 0 28px 44px -18px rgba(13,13,13,0.6)",
+        "purpose": "Estampa al pasar el cursor."
+      },
+      {
+        "name": "proof-on-plate",
+        "value": "0 1px 0 rgba(243,243,241,0.08), 0 18px 36px -16px rgba(0,0,0,0.9)",
+        "purpose": "Estampa dentro de un bloque negro."
+      },
+      {
+        "name": "platemark",
+        "value": "border 1px rgba(13,13,13,0.2) a 7px + inset 1px 1px 2px rgba(13,13,13,0.16), 1px 1px 0 rgba(255,255,255,0.7); en la hoja de pruebas: 0 0 0 7px #f3f3f1, 0 0 0 8px rgba(13,13,13,0.2), 1px 1px 0 8px rgba(255,255,255,0.7); bajo 600px: 0 0 0 5px #f3f3f1, 0 0 0 6px rgba(13,13,13,0.2)",
+        "purpose": "Huella de plancha ceñida a la imagen."
+      },
+      {
+        "name": "sheet-sunk",
+        "value": "inset 0 0 0 5px #f3f3f1, inset 0 0 0 6px rgba(13,13,13,0.16), inset 2px 2px 4px 5px rgba(13,13,13,0.06)",
+        "purpose": "Huella hundida de las hojas de tamaño sin elegir."
+      },
+      {
+        "name": "viewer-proof",
+        "value": "0 24px 50px -20px rgba(0,0,0,0.9)",
+        "purpose": "Imagen en el visor."
+      },
+      {
+        "name": "taco-edge",
+        "value": "inset 0 0 0 2px #f3f3f1 (sobre tinta) / inset 0 0 0 2px #0d0d0d (sobre papel)",
+        "purpose": "Contorno interior de taco invertido o de línea (papel sobre tinta o tinta sobre papel)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Única curva del sistema."
+      },
+      {
+        "name": "ink-roll",
+        "value": "0.95s clip-path inset(-30px 100% -30px 0) → inset(-30px -30px -30px 0)",
+        "purpose": "El rodillo entinta el bloque del inicio una vez al cargar."
+      },
+      {
+        "name": "rise",
+        "value": "0.7s, opacity 0 + translateY(0.75rem), retardo 0.4–0.5s",
+        "purpose": "Contenido del bloque del inicio."
+      },
+      {
+        "name": "proof-pull",
+        "value": "0.8s, opacity 0 + translateY(-1.25rem) + rotate(r − 2deg) + blur(2px)",
+        "purpose": "Estampas que caen sobre la mesa (inicio escalonado 0.45/0.6/0.7s; visor 0.55s)."
+      },
+      {
+        "name": "view-transition",
+        "value": "0.45s",
+        "purpose": "Cambio de filtro en la hoja de pruebas."
+      },
+      {
+        "name": "state",
+        "value": "0.2s–0.5s",
+        "purpose": "Hover de enlaces (0.2s), tacos (0.3s), hojas (0.35s), estampas (0.5s)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "inscription-mid",
+        "value": "1200px"
+      },
+      {
+        "name": "wide",
+        "value": "1100px"
+      },
+      {
+        "name": "two-column-sheet",
+        "value": "900px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "860px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "inscription-stack",
+        "value": "600px"
+      },
+      {
+        "name": "filters-scroll",
+        "value": "520px"
+      },
+      {
+        "name": "narrow",
+        "value": "420px"
+      }
+    ],
+    "materials": [
+      {
+        "name": "gouge",
+        "value": "assets/gouge.svg",
+        "purpose": "Cortes en V de gubia en papel, agrupados hacia los bordes, a background-size: cover; fondo de .block, visor, menú móvil y hoja elegida."
+      },
+      {
+        "name": "edge",
+        "value": "assets/edge-v.svg, assets/edge-h.svg",
+        "purpose": "Borde desgarrado de 24px que sangra 22px fuera de la plancha."
+      },
+      {
+        "name": "contact-veil",
+        "value": "linear-gradient(rgba(13,13,13,0.6), rgba(13,13,13,0.6)) sobre assets/gouge.svg",
+        "purpose": "Apaga la gubia en el bloque de contacto para que el formulario lea limpio."
+      },
+      {
+        "name": "taco-mask",
+        "value": "assets/taco-mask.svg",
+        "purpose": "Máscara de filo cortado de los tacos, 100% × 100%."
+      },
+      {
+        "name": "pencil-line",
+        "value": "assets/pencil-line.svg (papel), assets/pencil-line-ink.svg (tinta)",
+        "purpose": "Subrayado a lápiz de estados activos, 100% × 0.55em."
+      },
+      {
+        "name": "carve",
+        "value": "SVG filter #carve / #carve-soft en index.html",
+        "purpose": "Talla de letra de madera (#carve en títulos; #carve-soft en letras de hoja, sellos y menú móvil)."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Taco papel",
+      "kind": "button",
+      "refersTo": "taco-paper",
+      "description": "Acción primaria sobre plancha negra (Pide tu retrato, Enviar).",
+      "html": "<div class=\"ds-plate\"><a href=\"#\" class=\"ds-taco ds-taco-paper\">Pide tu retrato</a></div>",
+      "css": ".ds-plate{background:var(--ink, #0d0d0d);padding:2rem;} .ds-taco{display:inline-flex;align-items:center;gap:0.5em;padding:1.05rem 1.5rem 0.95rem;font:400 1rem/1 Ultra, 'Rockwell Extra Bold', serif;text-transform:uppercase;letter-spacing:0.02em;text-decoration:none;border:0;border-radius:0;cursor:pointer;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 50%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0.00 0.38 L7.00 0.17 L14.00 0.63 L21.00 0.25 L28.00 0.11 L35.00 0.64 L42.00 1.47 L49.00 1.28 L56.00 1.22 L63.00 0.36 L70.00 0.86 L77.00 0.44 L84.00 0.28 L91.00 0.17 L98.00 0.34 L105.00 1.48 L112.00 1.33 L119.00 1.29 L126.00 1.28 L133.00 0.31 L140.00 0.50 L147.00 1.00 L154.00 1.17 L161.00 1.37 L168.00 1.41 L175.00 0.14 L182.00 0.97 L189.00 1.07 L196.00 0.81 L199.72 0.00 L199.24 5.00 L199.86 10.00 L198.50 15.00 L198.62 20.00 L199.12 25.00 L199.52 30.00 L198.55 35.00 L199.08 40.00 L198.59 45.00 L198.64 50.00 L200.00 49.19 L193.00 49.34 L186.00 49.04 L179.00 49.31 L172.00 49.74 L165.00 49.51 L158.00 48.70 L151.00 49.93 L144.00 49.93 L137.00 49.00 L130.00 49.55 L123.00 49.14 L116.00 49.25 L109.00 49.45 L102.00 48.40 L95.00 49.69 L88.00 49.34 L81.00 49.68 L74.00 48.99 L67.00 49.56 L60.00 49.43 L53.00 48.80 L46.00 49.49 L39.00 49.11 L32.00 48.55 L25.00 49.84 L18.00 49.90 L11.00 49.63 L4.00 48.78 L0.98 50.00 L0.38 45.00 L0.53 40.00 L0.28 35.00 L0.73 30.00 L0.07 25.00 L1.12 20.00 L1.43 15.00 L1.53 10.00 L1.18 5.00 L1.54 0.00Z%22 fill=%22%23000%22/%3E%3C/svg%3E\") 0 0/100% 100% no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 50%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0.00 0.38 L7.00 0.17 L14.00 0.63 L21.00 0.25 L28.00 0.11 L35.00 0.64 L42.00 1.47 L49.00 1.28 L56.00 1.22 L63.00 0.36 L70.00 0.86 L77.00 0.44 L84.00 0.28 L91.00 0.17 L98.00 0.34 L105.00 1.48 L112.00 1.33 L119.00 1.29 L126.00 1.28 L133.00 0.31 L140.00 0.50 L147.00 1.00 L154.00 1.17 L161.00 1.37 L168.00 1.41 L175.00 0.14 L182.00 0.97 L189.00 1.07 L196.00 0.81 L199.72 0.00 L199.24 5.00 L199.86 10.00 L198.50 15.00 L198.62 20.00 L199.12 25.00 L199.52 30.00 L198.55 35.00 L199.08 40.00 L198.59 45.00 L198.64 50.00 L200.00 49.19 L193.00 49.34 L186.00 49.04 L179.00 49.31 L172.00 49.74 L165.00 49.51 L158.00 48.70 L151.00 49.93 L144.00 49.93 L137.00 49.00 L130.00 49.55 L123.00 49.14 L116.00 49.25 L109.00 49.45 L102.00 48.40 L95.00 49.69 L88.00 49.34 L81.00 49.68 L74.00 48.99 L67.00 49.56 L60.00 49.43 L53.00 48.80 L46.00 49.49 L39.00 49.11 L32.00 48.55 L25.00 49.84 L18.00 49.90 L11.00 49.63 L4.00 48.78 L0.98 50.00 L0.38 45.00 L0.53 40.00 L0.28 35.00 L0.73 30.00 L0.07 25.00 L1.12 20.00 L1.43 15.00 L1.53 10.00 L1.18 5.00 L1.54 0.00Z%22 fill=%22%23000%22/%3E%3C/svg%3E\") 0 0/100% 100% no-repeat;transition:transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);} .ds-taco-paper{background:var(--paper, #f3f3f1);color:var(--ink, #0d0d0d);} .ds-taco-paper:hover{background:var(--ink, #0d0d0d);color:var(--paper, #f3f3f1);box-shadow:inset 0 0 0 2px var(--paper, #f3f3f1);} .ds-taco:active{transform:translateY(2px);} .ds-taco:focus-visible{outline:2px dashed currentColor;outline-offset:4px;}"
+    },
+    {
+      "name": "Taco tinta",
+      "kind": "button",
+      "refersTo": "taco-ink",
+      "description": "Acción primaria sobre papel (Pedir A4).",
+      "html": "<a href=\"#\" class=\"ds-taco ds-taco-ink\">Pedir A4</a>",
+      "css": ".ds-taco{display:inline-flex;align-items:center;gap:0.5em;padding:1.05rem 1.5rem 0.95rem;font:400 1rem/1 Ultra, 'Rockwell Extra Bold', serif;text-transform:uppercase;letter-spacing:0.02em;text-decoration:none;border:0;border-radius:0;cursor:pointer;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 50%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0.00 0.38 L7.00 0.17 L14.00 0.63 L21.00 0.25 L28.00 0.11 L35.00 0.64 L42.00 1.47 L49.00 1.28 L56.00 1.22 L63.00 0.36 L70.00 0.86 L77.00 0.44 L84.00 0.28 L91.00 0.17 L98.00 0.34 L105.00 1.48 L112.00 1.33 L119.00 1.29 L126.00 1.28 L133.00 0.31 L140.00 0.50 L147.00 1.00 L154.00 1.17 L161.00 1.37 L168.00 1.41 L175.00 0.14 L182.00 0.97 L189.00 1.07 L196.00 0.81 L199.72 0.00 L199.24 5.00 L199.86 10.00 L198.50 15.00 L198.62 20.00 L199.12 25.00 L199.52 30.00 L198.55 35.00 L199.08 40.00 L198.59 45.00 L198.64 50.00 L200.00 49.19 L193.00 49.34 L186.00 49.04 L179.00 49.31 L172.00 49.74 L165.00 49.51 L158.00 48.70 L151.00 49.93 L144.00 49.93 L137.00 49.00 L130.00 49.55 L123.00 49.14 L116.00 49.25 L109.00 49.45 L102.00 48.40 L95.00 49.69 L88.00 49.34 L81.00 49.68 L74.00 48.99 L67.00 49.56 L60.00 49.43 L53.00 48.80 L46.00 49.49 L39.00 49.11 L32.00 48.55 L25.00 49.84 L18.00 49.90 L11.00 49.63 L4.00 48.78 L0.98 50.00 L0.38 45.00 L0.53 40.00 L0.28 35.00 L0.73 30.00 L0.07 25.00 L1.12 20.00 L1.43 15.00 L1.53 10.00 L1.18 5.00 L1.54 0.00Z%22 fill=%22%23000%22/%3E%3C/svg%3E\") 0 0/100% 100% no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 50%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0.00 0.38 L7.00 0.17 L14.00 0.63 L21.00 0.25 L28.00 0.11 L35.00 0.64 L42.00 1.47 L49.00 1.28 L56.00 1.22 L63.00 0.36 L70.00 0.86 L77.00 0.44 L84.00 0.28 L91.00 0.17 L98.00 0.34 L105.00 1.48 L112.00 1.33 L119.00 1.29 L126.00 1.28 L133.00 0.31 L140.00 0.50 L147.00 1.00 L154.00 1.17 L161.00 1.37 L168.00 1.41 L175.00 0.14 L182.00 0.97 L189.00 1.07 L196.00 0.81 L199.72 0.00 L199.24 5.00 L199.86 10.00 L198.50 15.00 L198.62 20.00 L199.12 25.00 L199.52 30.00 L198.55 35.00 L199.08 40.00 L198.59 45.00 L198.64 50.00 L200.00 49.19 L193.00 49.34 L186.00 49.04 L179.00 49.31 L172.00 49.74 L165.00 49.51 L158.00 48.70 L151.00 49.93 L144.00 49.93 L137.00 49.00 L130.00 49.55 L123.00 49.14 L116.00 49.25 L109.00 49.45 L102.00 48.40 L95.00 49.69 L88.00 49.34 L81.00 49.68 L74.00 48.99 L67.00 49.56 L60.00 49.43 L53.00 48.80 L46.00 49.49 L39.00 49.11 L32.00 48.55 L25.00 49.84 L18.00 49.90 L11.00 49.63 L4.00 48.78 L0.98 50.00 L0.38 45.00 L0.53 40.00 L0.28 35.00 L0.73 30.00 L0.07 25.00 L1.12 20.00 L1.43 15.00 L1.53 10.00 L1.18 5.00 L1.54 0.00Z%22 fill=%22%23000%22/%3E%3C/svg%3E\") 0 0/100% 100% no-repeat;transition:transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);} .ds-taco-ink{background:var(--ink, #0d0d0d);color:var(--paper, #f3f3f1);} .ds-taco-ink:hover{background:var(--paper, #f3f3f1);color:var(--ink, #0d0d0d);box-shadow:inset 0 0 0 2px var(--ink, #0d0d0d);} .ds-taco:active{transform:translateY(2px);} .ds-taco:focus-visible{outline:2px dashed currentColor;outline-offset:4px;}"
+    },
+    {
+      "name": "Taco de línea",
+      "kind": "button",
+      "refersTo": "taco-line",
+      "description": "Acción secundaria sobre plancha negra (Ver la obra).",
+      "html": "<div class=\"ds-plate\"><a href=\"#\" class=\"ds-taco ds-taco-line\">Ver la obra</a></div>",
+      "css": ".ds-plate{background:var(--ink, #0d0d0d);padding:2rem;} .ds-taco{display:inline-flex;align-items:center;gap:0.5em;padding:1.05rem 1.5rem 0.95rem;font:400 1rem/1 Ultra, 'Rockwell Extra Bold', serif;text-transform:uppercase;letter-spacing:0.02em;text-decoration:none;border:0;border-radius:0;cursor:pointer;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 50%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0.00 0.38 L7.00 0.17 L14.00 0.63 L21.00 0.25 L28.00 0.11 L35.00 0.64 L42.00 1.47 L49.00 1.28 L56.00 1.22 L63.00 0.36 L70.00 0.86 L77.00 0.44 L84.00 0.28 L91.00 0.17 L98.00 0.34 L105.00 1.48 L112.00 1.33 L119.00 1.29 L126.00 1.28 L133.00 0.31 L140.00 0.50 L147.00 1.00 L154.00 1.17 L161.00 1.37 L168.00 1.41 L175.00 0.14 L182.00 0.97 L189.00 1.07 L196.00 0.81 L199.72 0.00 L199.24 5.00 L199.86 10.00 L198.50 15.00 L198.62 20.00 L199.12 25.00 L199.52 30.00 L198.55 35.00 L199.08 40.00 L198.59 45.00 L198.64 50.00 L200.00 49.19 L193.00 49.34 L186.00 49.04 L179.00 49.31 L172.00 49.74 L165.00 49.51 L158.00 48.70 L151.00 49.93 L144.00 49.93 L137.00 49.00 L130.00 49.55 L123.00 49.14 L116.00 49.25 L109.00 49.45 L102.00 48.40 L95.00 49.69 L88.00 49.34 L81.00 49.68 L74.00 48.99 L67.00 49.56 L60.00 49.43 L53.00 48.80 L46.00 49.49 L39.00 49.11 L32.00 48.55 L25.00 49.84 L18.00 49.90 L11.00 49.63 L4.00 48.78 L0.98 50.00 L0.38 45.00 L0.53 40.00 L0.28 35.00 L0.73 30.00 L0.07 25.00 L1.12 20.00 L1.43 15.00 L1.53 10.00 L1.18 5.00 L1.54 0.00Z%22 fill=%22%23000%22/%3E%3C/svg%3E\") 0 0/100% 100% no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 50%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0.00 0.38 L7.00 0.17 L14.00 0.63 L21.00 0.25 L28.00 0.11 L35.00 0.64 L42.00 1.47 L49.00 1.28 L56.00 1.22 L63.00 0.36 L70.00 0.86 L77.00 0.44 L84.00 0.28 L91.00 0.17 L98.00 0.34 L105.00 1.48 L112.00 1.33 L119.00 1.29 L126.00 1.28 L133.00 0.31 L140.00 0.50 L147.00 1.00 L154.00 1.17 L161.00 1.37 L168.00 1.41 L175.00 0.14 L182.00 0.97 L189.00 1.07 L196.00 0.81 L199.72 0.00 L199.24 5.00 L199.86 10.00 L198.50 15.00 L198.62 20.00 L199.12 25.00 L199.52 30.00 L198.55 35.00 L199.08 40.00 L198.59 45.00 L198.64 50.00 L200.00 49.19 L193.00 49.34 L186.00 49.04 L179.00 49.31 L172.00 49.74 L165.00 49.51 L158.00 48.70 L151.00 49.93 L144.00 49.93 L137.00 49.00 L130.00 49.55 L123.00 49.14 L116.00 49.25 L109.00 49.45 L102.00 48.40 L95.00 49.69 L88.00 49.34 L81.00 49.68 L74.00 48.99 L67.00 49.56 L60.00 49.43 L53.00 48.80 L46.00 49.49 L39.00 49.11 L32.00 48.55 L25.00 49.84 L18.00 49.90 L11.00 49.63 L4.00 48.78 L0.98 50.00 L0.38 45.00 L0.53 40.00 L0.28 35.00 L0.73 30.00 L0.07 25.00 L1.12 20.00 L1.43 15.00 L1.53 10.00 L1.18 5.00 L1.54 0.00Z%22 fill=%22%23000%22/%3E%3C/svg%3E\") 0 0/100% 100% no-repeat;transition:transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);} .ds-taco-line{background:transparent;color:var(--paper, #f3f3f1);box-shadow:inset 0 0 0 2px var(--paper, #f3f3f1);} .ds-taco-line:hover{background:var(--paper, #f3f3f1);color:var(--ink, #0d0d0d);} .ds-taco:active{transform:translateY(2px);} .ds-taco:focus-visible{outline:2px dashed currentColor;outline-offset:4px;}"
+    },
+    {
+      "name": "Navegación",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Cabecera de tinta con marca tallada, enlaces en Label y subrayado a lápiz en la sección actual.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-nav-brand\">A.&nbsp;Olivera</a><a href=\"#\" class=\"ds-nav-link\" aria-current=\"true\">Obra</a><a href=\"#\" class=\"ds-nav-link\">Comisiones</a><a href=\"#\" class=\"ds-nav-link\">Contacto</a><button type=\"button\" class=\"ds-lang\">EN</button></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:2rem;height:4rem;padding:0 1.5rem;background:var(--ink, #0d0d0d);color:var(--paper, #f3f3f1);font-family:Archivo, system-ui, sans-serif;} .ds-nav-brand{font:400 1.05rem/1 Ultra, serif;text-transform:uppercase;text-decoration:none;color:inherit;margin-right:auto;} .ds-nav-link{padding:0.5rem 0 0.6rem;font-weight:600;font-size:0.8125rem;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:var(--paper-dim, #b6b6b3);transition:color 0.2s cubic-bezier(0.16, 1, 0.3, 1);} .ds-nav-link:hover,.ds-nav-link[aria-current=true]{color:var(--paper, #f3f3f1);} .ds-nav-link[aria-current=true]{background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6.5C20 4.2 41 5.6 60 4.6S98 3.4 118 5.2' fill='none' stroke='%23f3f3f1' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E\") 0 100%/100% 0.55em no-repeat;} .ds-nav-link:focus-visible,.ds-lang:focus-visible{outline:2px solid currentColor;outline-offset:4px;} .ds-lang{min-width:2.75rem;min-height:2.25rem;padding:0 0.6rem;font:600 0.75rem/1 Archivo, sans-serif;letter-spacing:0.14em;background:none;border:0;color:var(--paper, #f3f3f1);box-shadow:inset 0 0 0 1px var(--paper-dim, #b6b6b3);cursor:pointer;} .ds-lang:hover{box-shadow:inset 0 0 0 1.5px var(--paper, #f3f3f1);}"
+    },
+    {
+      "name": "Filtros de técnica",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "Botones de texto sobre papel con contador; el elegido pasa a tinta con subrayado a lápiz.",
+      "html": "<div class=\"ds-paper\"><button type=\"button\" class=\"ds-filter\" aria-pressed=\"true\">Todo <span class=\"ds-count\">30</span></button><button type=\"button\" class=\"ds-filter\" aria-pressed=\"false\">Grafito <span class=\"ds-count\">7</span></button><button type=\"button\" class=\"ds-filter\" aria-pressed=\"false\">Bolígrafo <span class=\"ds-count\">15</span></button></div>",
+      "css": ".ds-paper{display:flex;gap:1.75rem;background:var(--paper, #f3f3f1);padding:2rem;} .ds-filter{padding:0.5rem 0 0.65rem;background:none;border:0;cursor:pointer;white-space:nowrap;font:600 0.8125rem/1 Archivo, sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:var(--graphite, #5c5c5c);transition:color 0.2s cubic-bezier(0.16, 1, 0.3, 1);} .ds-filter:hover,.ds-filter[aria-pressed=true]{color:var(--ink, #0d0d0d);} .ds-filter[aria-pressed=true]{background:url(\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 10%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M2 6.5C20 4.2 41 5.6 60 4.6S98 3.4 118 5.2%22 fill=%22none%22 stroke=%22%230d0d0d%22 stroke-width=%222.2%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M6 7.6C30 6.4 70 7 112 5.9%22 fill=%22none%22 stroke=%22%230d0d0d%22 stroke-width=%221%22 stroke-linecap=%22round%22 opacity=%22.6%22/%3E%3C/svg%3E\") 0 100%/100% 0.55em no-repeat;} .ds-filter:focus-visible{outline:2px solid currentColor;outline-offset:4px;} .ds-count{font-weight:400;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Estampa de la hoja de pruebas",
+      "kind": "card",
+      "refersTo": "proof-sheet-item",
+      "description": "Signature: cada obra como prueba derecha sobre papel, imagen a todo el ancho con huella de plancha ceñida; inscripción con título y estado en la primera línea y técnica · tamaño · año centrados en la segunda.",
+      "html": "<figure class=\"ds-proof\"><button type=\"button\" class=\"ds-proof-open\"><svg class=\"ds-art\" viewBox=\"0 0 120 160\" aria-hidden=\"true\"><rect width=\"120\" height=\"160\" fill=\"#2a2a2a\"/><path d=\"M30 120c10-40 50-40 60 0\" fill=\"none\" stroke=\"#9c9c9c\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"60\" r=\"22\" fill=\"#7e7e7e\"/></svg></button><figcaption class=\"ds-ins\"><span class=\"ds-ins-title\">El Joker</span><span class=\"ds-ins-state\">disponible</span><span class=\"ds-ins-meta\"><span>Grafito</span> · <span>A4 · 2024</span></span></figcaption></figure>",
+      "css": ".ds-proof{display:grid;grid-template-rows:1fr auto;width:18rem;margin:1.5rem;background:var(--paper, #f3f3f1);padding:1.25rem;box-shadow:0 1px 2px rgba(13,13,13,0.22),0 14px 30px -14px rgba(13,13,13,0.5);transition:transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1);} .ds-proof:hover{transform:translateY(-6px);box-shadow:0 2px 4px rgba(13,13,13,0.18),0 28px 44px -18px rgba(13,13,13,0.6);} .ds-proof-open{display:grid;place-items:center;width:100%;padding:8px;box-sizing:border-box;border:0;background:none;cursor:zoom-in;} .ds-art{display:block;width:100%;height:auto;box-shadow:0 0 0 7px var(--paper, #f3f3f1),0 0 0 8px rgba(13,13,13,0.2),1px 1px 0 8px rgba(255,255,255,0.7);} .ds-proof-open:focus-visible{outline:2px dashed var(--ink, #0d0d0d);outline-offset:8px;} .ds-ins{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:baseline;gap:0.35rem 0.75rem;margin-top:0.9rem;color:var(--ink, #0d0d0d);} .ds-ins-title{font:400 1.75rem/1 'Reenie Beanie', 'Bradley Hand', cursive;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;} .ds-ins-meta{grid-column:1/-1;grid-row:2;white-space:nowrap;text-align:center;font:600 0.6875rem/1.6 Archivo, sans-serif;letter-spacing:0.08em;text-transform:uppercase;color:var(--graphite, #5c5c5c);font-variant-numeric:tabular-nums;} .ds-ins-state{justify-self:end;text-align:right;font:400 1.3rem/1 'Reenie Beanie', cursive;color:var(--graphite, #5c5c5c);}"
+    },
+    {
+      "name": "Estampa del inicio",
+      "kind": "card",
+      "refersTo": "proof",
+      "description": "Estampa girada que monta el borde de la plancha; huella de plancha como marco hundido a 7px.",
+      "html": "<div class=\"ds-plate\"><figure class=\"ds-hproof\"><button type=\"button\" class=\"ds-hopen\"><svg viewBox=\"0 0 120 160\" width=\"100%\" aria-hidden=\"true\"><rect width=\"120\" height=\"160\" fill=\"#2a2a2a\"/><circle cx=\"60\" cy=\"60\" r=\"22\" fill=\"#7e7e7e\"/></svg></button><figcaption class=\"ds-hins\"><span class=\"ds-hins-title\">Monja</span><span class=\"ds-hins-sign\">A.O.</span></figcaption></figure></div>",
+      "css": ".ds-plate{background:var(--ink, #0d0d0d);padding:2.5rem;} .ds-hproof{--r:-1.2deg;width:12rem;margin:0;background:var(--paper, #f3f3f1);padding:0.9rem 0.9rem 0.7rem;transform:rotate(var(--r));box-shadow:0 1px 0 rgba(243,243,241,0.08),0 18px 36px -16px rgba(0,0,0,0.9);transition:transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);} .ds-hproof:hover{transform:rotate(0deg) translateY(-6px);} .ds-hopen{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;} .ds-hopen svg{display:block;} .ds-hopen::after{content:'';position:absolute;inset:-7px;border:1px solid rgba(13,13,13,0.2);box-shadow:inset 1px 1px 2px rgba(13,13,13,0.16),1px 1px 0 rgba(255,255,255,0.7);pointer-events:none;} .ds-hopen:focus-visible{outline:2px dashed var(--ink, #0d0d0d);outline-offset:8px;} .ds-hins{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:baseline;gap:0 0.75rem;margin-top:0.9rem;color:var(--ink, #0d0d0d);} .ds-hins-title{font:400 1.5rem/1 'Reenie Beanie', cursive;} .ds-hins-sign{font:400 1.3rem/1 'Reenie Beanie', cursive;color:var(--graphite, #5c5c5c);}"
+    },
+    {
+      "name": "Hoja de tamaño",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "Signature: hojas A5/A4/A3 a escala real como radiogrupo; papel con filete y huella hundida, la elegida se vuelve plancha de tinta.",
+      "html": "<div class=\"ds-sheets\" role=\"radiogroup\" aria-label=\"Tamaño\"><button type=\"button\" class=\"ds-sheet\" role=\"radio\" aria-checked=\"false\" style=\"--w:148;--h:210\"><span class=\"ds-letter\">A5</span><span class=\"ds-price\">$50.000</span></button><button type=\"button\" class=\"ds-sheet\" role=\"radio\" aria-checked=\"true\" style=\"--w:210;--h:297\"><span class=\"ds-letter\">A4</span><span class=\"ds-price\">$80.000</span></button><button type=\"button\" class=\"ds-sheet\" role=\"radio\" aria-checked=\"false\" style=\"--w:297;--h:420\"><span class=\"ds-letter\">A3</span><span class=\"ds-price\">$125.000</span></button></div>",
+      "css": ".ds-sheets{display:flex;align-items:flex-end;gap:1.25rem;padding:1.5rem;background:var(--paper, #f3f3f1);} .ds-sheet{--u:0.6px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;width:calc(var(--w) * var(--u));height:calc(var(--h) * var(--u));padding:0.6rem;text-align:left;cursor:pointer;color:var(--ink, #0d0d0d);background:var(--paper, #f3f3f1);border:1px solid var(--graphite, #5c5c5c);border-radius:0;box-shadow:inset 0 0 0 5px var(--paper, #f3f3f1),inset 0 0 0 6px rgba(13,13,13,0.16),inset 2px 2px 4px 5px rgba(13,13,13,0.06);transition:background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),color 0.35s cubic-bezier(0.16, 1, 0.3, 1),border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);} .ds-sheet:hover{border-color:var(--ink, #0d0d0d);transform:translateY(-4px);} .ds-sheet[aria-checked=true]{background:var(--ink, #0d0d0d);box-shadow:none;border:1.5px solid var(--ink, #0d0d0d);color:var(--paper, #f3f3f1);} .ds-sheet:focus-visible{outline:2px dashed var(--ink, #0d0d0d);outline-offset:5px;} .ds-letter{font:400 2.25rem/0.9 Ultra, serif;} .ds-price{font:600 0.8125rem/1 Archivo, sans-serif;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Campo de formulario",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "Papel sobre plancha negra, sin borde ni radio; foco con contorno de papel.",
+      "html": "<div class=\"ds-plate\"><label class=\"ds-field\"><span class=\"ds-label\">Correo electrónico</span><input class=\"ds-input\" type=\"email\" placeholder=\"tu@correo.com\"></label></div>",
+      "css": ".ds-plate{background:var(--ink, #0d0d0d);padding:2rem;} .ds-field{display:grid;gap:0.45rem;} .ds-label{font:600 0.75rem/1 Archivo, sans-serif;letter-spacing:0.14em;text-transform:uppercase;color:var(--paper-dim, #b6b6b3);} .ds-input{width:100%;min-height:3rem;padding:0.8rem 0.95rem;border:0;border-radius:0;background:var(--paper, #f3f3f1);color:var(--ink, #0d0d0d);caret-color:var(--ink, #0d0d0d);font:400 1rem/1.6 Archivo, sans-serif;box-sizing:border-box;} .ds-input::placeholder{color:var(--graphite, #5c5c5c);opacity:1;} .ds-input:focus-visible{outline:2px solid var(--paper, #f3f3f1);outline-offset:3px;} .ds-input:user-invalid{outline:2px dashed var(--paper, #f3f3f1);outline-offset:3px;}"
+    },
+    {
+      "name": "Botones del visor",
+      "kind": "button",
+      "refersTo": "viewer-btn",
+      "description": "Botones cuadrados de 3rem en la barra del visor; hover invierte a papel.",
+      "html": "<div class=\"ds-bar\"><p class=\"ds-count\">07 / 30</p><button type=\"button\" class=\"ds-vbtn\" aria-label=\"Obra siguiente\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h13M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\"/></svg></button><button type=\"button\" class=\"ds-vbtn\" aria-label=\"Cerrar\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\"/></svg></button></div>",
+      "css": ".ds-bar{display:flex;align-items:center;gap:0.5rem;padding:1rem 1.5rem 1.25rem;background:var(--ink, #0d0d0d);color:var(--paper, #f3f3f1);border-top:1px solid rgba(243,243,241,0.18);} .ds-count{margin:0 auto 0 0;font:400 1.5rem/1 Ultra, serif;font-variant-numeric:tabular-nums;} .ds-vbtn{display:grid;place-items:center;width:3rem;height:3rem;padding:0;border:0;border-radius:0;background:none;cursor:pointer;color:var(--paper, #f3f3f1);box-shadow:inset 0 0 0 1.5px var(--paper-dim, #b6b6b3);transition:box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),color 0.2s cubic-bezier(0.16, 1, 0.3, 1);} .ds-vbtn svg{width:1.25rem;height:1.25rem;} .ds-vbtn:hover{background:var(--paper, #f3f3f1);color:var(--ink, #0d0d0d);} .ds-vbtn:active{transform:translateY(2px);} .ds-vbtn:focus-visible{outline:2px solid currentColor;outline-offset:4px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El taller de grabado",
+    "overview": "La página es un taller de grabado. Los bloques negros son planchas talladas a gubia: llevan el nombre y las acciones del inicio, el formulario de contacto (con la gubia apagada por un velo de tinta) y el visor. La obra y las comisiones viven sobre papel, como la mesa donde se tienden las pruebas. Cada dibujo entra como estampa con huella de plancha y una inscripción a lápiz debajo, como una prueba de artista firmada. La interfaz habla solo en tinta y papel; el único color de la página es el de la obra, que se muestra tal cual, sin filtros.\n\nEl material manda sobre la decoración: los cortes en V de la gubia agrupados hacia los bordes de la plancha (`assets/gouge.svg`), los bordes desgarrados (`edge-v.svg`, `edge-h.svg`), el filo cortado de los tacos (`taco-mask.svg`) y el filtro SVG de talla (`#carve`, `#carve-soft`) son la textura entera del sistema. Las letras de madera se tallan, los botones son tacos recortados, el estado activo es un trazo de lápiz. Nada brilla, nada se redondea.\n\nSe rechaza la galería negra con cuadrícula masonry de tarjetas y texto fino que trae cualquier portafolio, y se rechaza cualquier acento de color en la interfaz (pin del usuario: solo blanco y negro).",
+    "keyCharacteristics": [
+      "Dos materiales: plancha negra entintada y papel claro; grafito como tercer valor para lo secundario.",
+      "Letra de madera Ultra tallada para títulos; Archivo para todo lo que se lee; Reenie Beanie solo para inscripciones a lápiz.",
+      "La galería es una hoja de pruebas sobre papel: hojas del mismo ancho, derechas y alineadas por filas, con la huella de plancha ceñida a cada imagen.",
+      "Esquinas rectas en todo; la irregularidad la ponen los SVG de corte y el filtro de talla, no el radio.",
+      "Un solo gesto de entrada: el rodillo entinta el bloque una vez al cargar."
+    ],
+    "rules": [
+      {
+        "name": "The Tinta y Papel Rule",
+        "body": "La interfaz no tiene ni un tono fuera de estos valores; el color solo existe dentro de las imágenes de la obra, que nunca se filtran ni se desaturan.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plancha Invertida Rule",
+        "body": "Sobre plancha negra el texto es papel o papel apagado; sobre papel, tinta o grafito. Un estado activo o elegido invierte el par (papel sobre tinta ↔ tinta sobre papel) o sube de grafito a tinta; no se introduce un tercer color para marcarlo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lápiz Solo Inscribe Rule",
+        "body": "Reenie Beanie escribe lo que un grabador escribiría a lápiz en el margen de una prueba: título, firma, estado, una nota. Nunca un titular, un botón ni texto corrido.",
+        "section": "typography"
+      },
+      {
+        "name": "The Madera Tallada Rule",
+        "body": "Ultra va siempre en mayúsculas; los títulos llevan `#carve` y las letras de hoja, sellos y menú móvil llevan `#carve-soft`. Los tacos ya no se filtran: su talla es el recorte de `taco-mask.svg`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Estampa Monta el Borde Rule",
+        "body": "En el inicio, la obra se superpone al borde de la plancha; nunca queda encerrada dentro de una caja alineada con ella.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hoja de Pruebas Rule",
+        "body": "En la galería las estampas de una fila comparten ancho, alto y orientación, y la imagen siempre llena el ancho de la hoja; la diferencia de proporción entre obras se absorbe solo en el margen vertical de papel, nunca recortando la obra ni girando la hoja.",
+        "section": "layout"
+      },
+      {
+        "name": "The Huella de Plancha Rule",
+        "body": "Toda estampa lleva un marco hundido de 1px en tinta al 20% a 7px de la imagen, con luz de 1px abajo a la derecha; es la presión de la plancha, no un borde decorativo, y siempre ciñe la imagen, nunca la tarjeta.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** limitar la interfaz a tinta (#0d0d0d), papel (#f3f3f1), grafito (#5c5c5c) y papel apagado (#b6b6b3).",
+      "**Do** mostrar cada obra con su color original, sin filtros, sobre una estampa de papel con huella de plancha ceñida a la imagen e inscripción a lápiz.",
+      "**Do** escribir Ultra siempre en mayúsculas y tallar los títulos con `#carve`.",
+      "**Do** marcar el estado activo con el subrayado a lápiz o invirtiendo tinta y papel.",
+      "**Do** mantener la hoja de pruebas alineada por filas, con estampas derechas e imágenes a todo el ancho de la hoja.",
+      "**Do** mantener esquinas rectas (0px) en botones, campos, hojas y estampas.",
+      "**Do** usar solo los tamaños de la escala tipográfica; un tamaño nuevo se documenta aquí primero."
+    ],
+    "donts": [
+      "**Don't** añadir ningún color de acento a la interfaz, ni siquiera para errores o enlaces.",
+      "**Don't** construir la galería como cuadrícula negra de tarjetas con texto fino ni como masonry de alturas desiguales.",
+      "**Don't** usar Reenie Beanie para titulares, botones o párrafos.",
+      "**Don't** redondear esquinas ni simular irregularidad con `border-radius`; la irregularidad viene de los SVG de corte y del filtro.",
+      "**Don't** usar sombras duras desplazadas ni sombras proyectadas en tacos y campos.",
+      "**Don't** repetir el rodillo de tinta ni añadir animaciones de entrada por sección; el gesto ocurre una vez."
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' https://api.github.com; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Taller · Panel de obras</title>
+  <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" focusable="false">
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M5.5 12.5 12 19l6.5-6.5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4ZM13.5 6.5l4 4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M10 4h4M6.5 7l1 13h9l1-13M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 16l5-5 4 4 2.5-2.5L20 17"/><circle cx="15.5" cy="9" r="1.5"/></symbol>
+    <symbol id="i-grip" viewBox="0 0 24 24"><path d="M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11.5 5.5 5 12l6.5 6.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol>
+  </svg>
+
+  <!-- Acceso -->
+  <main id="login" class="login" hidden>
+    <div class="login-card">
+      <p class="mark">A. Olivera</p>
+      <h1>Panel de obras</h1>
+      <p class="login-lead">Aquí subes dibujos nuevos y cambias los que ya están en la web. Para entrar necesitas una llave de GitHub (un «token») con permiso para escribir en el repositorio <strong class="repo-name">aolivera0/web-dibujos</strong>.</p>
+
+      <form id="login-form" class="login-form" novalidate>
+        <label class="field">
+          <span class="field-label">Token de GitHub</span>
+          <input id="token" name="token" type="password" autocomplete="current-password" spellcheck="false" required>
+        </label>
+        <label class="check">
+          <input id="remember" type="checkbox">
+          <span>Recordar en este dispositivo</span>
+        </label>
+        <p class="login-error" id="login-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary" id="login-submit">Entrar</button>
+      </form>
+
+      <details class="help">
+        <summary>¿Cómo consigo el token?</summary>
+        <ol>
+          <li>En GitHub abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Settings → Developer settings → Fine-grained tokens → Generate new token</a>.</li>
+          <li>En <em>Repository access</em> elige <em>Only select repositories</em> y marca <strong>web-dibujos</strong>.</li>
+          <li>En <em>Permissions → Repository permissions</em> pon <strong>Contents</strong> en <em>Read and write</em>. No hace falta nada más.</li>
+          <li>Copia el token y pégalo aquí. Si lo pierdes, crea otro.</li>
+        </ol>
+        <p>El token solo se guarda en este navegador y solo se envía a GitHub. No lo compartas: quien lo tenga puede cambiar tu web.</p>
+      </details>
+    </div>
+  </main>
+
+  <!-- Panel -->
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <p class="mark">A. Olivera <span class="mark-sub">Panel de obras</span></p>
+      <p class="pending" id="pending" aria-live="polite">Sin cambios</p>
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-quiet" id="discard" disabled>Descartar</button>
+        <button type="button" class="btn btn-primary" id="publish" disabled>Publicar cambios</button>
+      </div>
+      <nav class="topbar-links" aria-label="Enlaces">
+        <a href="../" target="_blank" rel="noopener">Ver la web <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        <button type="button" class="link-btn" id="logout">Salir</button>
+      </nav>
+    </header>
+
+    <p class="banner" id="banner" role="status" hidden></p>
+
+    <div class="layout">
+      <section class="works" aria-labelledby="works-title">
+        <div class="works-head">
+          <h1 id="works-title">Obras <span class="works-count" id="works-count"></span></h1>
+          <label class="search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <span class="visually-hidden">Buscar por título</span>
+            <input type="search" id="search" placeholder="Buscar por título" autocomplete="off">
+          </label>
+          <button type="button" class="btn btn-primary" id="add"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Añadir dibujo</button>
+        </div>
+
+        <fieldset class="cover">
+          <legend>Portada</legend>
+          <p class="hint">Los tres dibujos que salen grandes al abrir la web.</p>
+          <div class="cover-slots">
+            <label class="cover-slot cover-main">
+              <span class="cover-thumb" data-slot="0"></span>
+              <span class="field-label">Principal</span>
+              <select data-slot="0"></select>
+            </label>
+            <label class="cover-slot">
+              <span class="cover-thumb" data-slot="1"></span>
+              <span class="field-label">Lateral 1</span>
+              <select data-slot="1"></select>
+            </label>
+            <label class="cover-slot">
+              <span class="cover-thumb" data-slot="2"></span>
+              <span class="field-label">Lateral 2</span>
+              <select data-slot="2"></select>
+            </label>
+          </div>
+        </fieldset>
+
+        <p class="hint list-hint">Arrastra las obras o usa las flechas para cambiar el orden en que aparecen.</p>
+        <ol class="work-list" id="work-list" aria-label="Obras en el orden de la galería"></ol>
+        <p class="empty" id="empty" hidden></p>
+      </section>
+
+      <section class="editor" id="editor" aria-labelledby="editor-title">
+        <div class="editor-idle" id="editor-idle">
+          <svg class="icon icon-lg" aria-hidden="true"><use href="#i-image"/></svg>
+          <p>Elige una obra de la lista para cambiar sus datos, o añade un dibujo nuevo.</p>
+          <button type="button" class="btn" id="add-2"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Añadir dibujo</button>
+        </div>
+
+        <form class="editor-form" id="editor-form" novalidate hidden>
+          <div class="editor-head">
+            <button type="button" class="icon-btn editor-back" id="editor-back" aria-label="Volver a la lista"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></button>
+            <h2 id="editor-title">Nuevo dibujo</h2>
+          </div>
+
+          <div class="drop" id="drop">
+            <div class="drop-preview" id="drop-preview" hidden></div>
+            <div class="drop-empty" id="drop-empty">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-image"/></svg>
+              <p>Arrastra aquí la foto del dibujo</p>
+            </div>
+            <label class="btn drop-pick">
+              <input type="file" id="file" accept="image/*" class="visually-hidden">
+              <span id="file-label">Elegir imagen</span>
+            </label>
+            <p class="drop-info" id="drop-info" aria-live="polite"></p>
+          </div>
+
+          <label class="field">
+            <span class="field-label">Título</span>
+            <input id="f-titulo" name="titulo" required maxlength="80" autocomplete="off">
+          </label>
+
+          <fieldset class="field">
+            <legend class="field-label">Técnica</legend>
+            <div class="seg" id="f-tecnica">
+              <label><input type="radio" name="tecnica" value="grafito" required><span>Grafito</span></label>
+              <label><input type="radio" name="tecnica" value="boligrafo"><span>Bolígrafo</span></label>
+              <label><input type="radio" name="tecnica" value="digital"><span>Digital</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field-label">Tamaño</span>
+              <select id="f-tamano" name="tamano">
+                <option value="">Sin tamaño</option>
+                <option value="A5">A5</option>
+                <option value="A4">A4</option>
+                <option value="A3">A3</option>
+              </select>
+            </label>
+            <label class="field">
+              <span class="field-label">Año</span>
+              <input id="f-anio" name="anio" inputmode="numeric" pattern="\d{4}" maxlength="4" placeholder="2026" autocomplete="off">
+            </label>
+          </div>
+
+          <label class="check check-box">
+            <input id="f-disponible" name="disponible" type="checkbox">
+            <span>Disponible <span class="hint">Si lo desmarcas, la obra lleva el sello «No disponible».</span></span>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Descripción de la imagen</span>
+            <textarea id="f-alt" name="alt" rows="3" required maxlength="200"></textarea>
+            <span class="hint">Una frase sobre lo que se ve. La leen los lectores de pantalla y los buscadores.</span>
+          </label>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+
+          <div class="editor-actions">
+            <button type="submit" class="btn btn-primary" id="editor-save">Añadir a la galería</button>
+            <button type="button" class="btn btn-quiet" id="editor-cancel">Cancelar</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <div class="loading" id="loading" role="status">Cargando…</div>
+</body>
+</html>

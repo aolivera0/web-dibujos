@@ -198,7 +198,7 @@ function render() {
           </span>
         </button>
         <span class="work-flags">
-          ${o.disponible ? '<span class="state">Disponible</span>' : '<span class="state state-off">No disponible</span>'}
+          <button type="button" class="state-toggle" role="switch" aria-checked="${o.disponible}" data-act="toggle" aria-label="${t}: disponible">${o.disponible ? "Disponible" : "No disponible"}</button>
           ${coverTag}
         </span>
         <span class="work-actions">
@@ -262,7 +262,16 @@ $("#work-list").addEventListener("click", (e) => {
   if (act === "edit") openEditor(id);
   if (act === "up" || act === "down") move(id, act === "up" ? -1 : 1, act);
   if (act === "delete") remove(id);
+  if (act === "toggle") toggleAvailable(id);
 });
+
+function toggleAvailable(id) {
+  const obra = byId(id);
+  obra.disponible = !obra.disponible;
+  if (state.editing?.id === id) f.disponible.checked = obra.disponible;
+  render();
+  $(`.work[data-id="${CSS.escape(id)}"] [data-act="toggle"]`)?.focus();
+}
 
 function move(id, delta, focusAct) {
   const list = state.data.obras;

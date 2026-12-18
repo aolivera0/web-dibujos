@@ -165,7 +165,8 @@
         "alto": 576,
         "grande": "imagenes/web/Mani-1400.webp",
         "anchoGrande": 1400
-      }
+      },
+      "oculta": true
     },
     {
       "id": "Pajarraco-2",

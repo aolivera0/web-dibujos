@@ -22,6 +22,8 @@
     <symbol id="i-grip" viewBox="0 0 24 24"><path d="M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01"/></symbol>
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
     <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11.5 5.5 5 12l6.5 6.5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M9.9 5.8A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-2.6 3.4M6.2 7.4C3.9 9.1 2.5 12 2.5 12S6 18.5 12 18.5a9.3 9.3 0 0 0 4.6-1.2M9.9 9.9a3 3 0 0 0 4.2 4.2M3.5 3.5l17 17"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol>
   </svg>
 
@@ -109,7 +111,7 @@
           </div>
         </fieldset>
 
-        <p class="hint list-hint">Arrastra las obras o usa las flechas para cambiar el orden. Pulsa «Disponible» o «No disponible» para cambiar el estado de una obra.</p>
+        <p class="hint list-hint">Arrastra las obras o usa las flechas para cambiar el orden. Pulsa «Disponible» o «No disponible» para cambiar el estado de una obra, y el ojo para ocultarla de la web sin borrarla.</p>
         <ol class="work-list" id="work-list" aria-label="Obras en el orden de la galería"></ol>
         <p class="empty" id="empty" hidden></p>
       </section>
@@ -173,6 +175,11 @@
           <label class="check check-box">
             <input id="f-disponible" name="disponible" type="checkbox">
             <span>Disponible <span class="hint">Si lo desmarcas, la obra lleva el sello «No disponible».</span></span>
+          </label>
+
+          <label class="check check-box">
+            <input id="f-oculta" name="oculta" type="checkbox">
+            <span>Ocultar en la web <span class="hint">Se queda guardada en el panel pero no aparece en la galería ni en la portada.</span></span>
           </label>
 
           <label class="field">

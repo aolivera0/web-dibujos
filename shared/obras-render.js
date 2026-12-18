@@ -86,17 +86,23 @@ ${ind}  </figure>
 ${ind}</li>`;
 }
 
+/* Obras que se ven en la web: las marcadas con «oculta» se quedan en los datos pero no se publican. */
+export function visibles(data) {
+  return data.obras.filter((o) => !o.oculta);
+}
+
 export function galleryHTML(data) {
-  return data.obras.map((o) => galleryItemHTML(o)).join("\n");
+  return visibles(data).map((o) => galleryItemHTML(o)).join("\n");
 }
 
 export function filtersHTML(data) {
-  const count = (tec) => data.obras.filter((o) => o.tecnica === tec).length;
+  const shown = visibles(data);
+  const count = (tec) => shown.filter((o) => o.tecnica === tec).length;
   const ind = "          ";
   const btn = (key, es, en, n, on) =>
     `${ind}<button type="button" class="filter" data-filter="${key}" aria-pressed="${on}"><span data-es="${es}" data-en="${en}">${es}</span> <span class="count">${n}</span></button>`;
   return [
-    btn("todo", "Todo", "All", data.obras.length, true),
+    btn("todo", "Todo", "All", shown.length, true),
     ...Object.entries(TECNICAS).map(([k, t]) => btn(k, t.es, t.en, count(k), false)),
   ].join("\n");
 }
@@ -126,14 +132,15 @@ ${ind}</figure>`;
 }
 
 export function portadaHTML(data) {
-  const byId = new Map(data.obras.map((o) => [o.id, o]));
+  const shown = visibles(data);
+  const byId = new Map(shown.map((o) => [o.id, o]));
   const slots = [
     [data.portada?.principal, "main"],
     [data.portada?.laterales?.[0], "a"],
     [data.portada?.laterales?.[1], "b"],
   ];
   const used = new Set();
-  const fallback = () => data.obras.find((o) => !used.has(o.id));
+  const fallback = () => shown.find((o) => !used.has(o.id));
   return slots
     .map(([id, kind]) => {
       let obra = byId.get(id);

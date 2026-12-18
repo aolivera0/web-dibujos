@@ -1,6 +1,6 @@
 import { GitHub, GitHubError } from "./github.js";
 import { prepararImagen } from "./imagenes.js";
-import { TECNICAS, applyToIndex, validate, uniqueId, esc } from "../shared/obras-render.js";
+import { TECNICAS, applyToIndex, validate, uniqueId, esc, visibles } from "../shared/obras-render.js";
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -113,7 +113,13 @@ function changes() {
   const reordered = order(state.baseline.obras) !== order(state.data.obras);
   const cover = JSON.stringify(state.baseline.portada) !== JSON.stringify(state.data.portada);
   const total = added.length + removed.length + edited.length + (reordered ? 1 : 0) + (cover ? 1 : 0);
-  return { added, removed, edited, reordered, cover, total };
+  const flipped = edited.filter((o) => Boolean(o.oculta) !== Boolean(before.get(o.id).oculta));
+  const hidden = flipped.filter((o) => o.oculta);
+  const shown = flipped.filter((o) => !o.oculta);
+  const strip = ({ oculta, ...rest }) => JSON.stringify(rest);
+  const onlyFlip = (o) => strip(o) === strip(before.get(o.id));
+  const otherEdits = edited.filter((o) => !flipped.includes(o) || !onlyFlip(o));
+  return { added, removed, edited, otherEdits, hidden, shown, reordered, cover, total };
 }
 
 const isDirty = () => state.data && changes().total > 0;
@@ -122,7 +128,9 @@ function commitMessage(c) {
   const parts = [];
   const names = (list) => list.map((o) => `«${o.titulo}»`).join(", ");
   if (c.added.length) parts.push(`añade ${names(c.added)}`);
-  if (c.edited.length) parts.push(`edita ${names(c.edited)}`);
+  if (c.otherEdits.length) parts.push(`edita ${names(c.otherEdits)}`);
+  if (c.hidden.length) parts.push(`oculta ${names(c.hidden)}`);
+  if (c.shown.length) parts.push(`muestra ${names(c.shown)}`);
   if (c.removed.length) parts.push(`quita ${names(c.removed)}`);
   if (c.reordered) parts.push("cambia el orden");
   if (c.cover) parts.push("cambia la portada");
@@ -179,7 +187,8 @@ function render() {
   const visible = data.obras.filter((o) => !query || o.titulo.toLowerCase().includes(query));
   const filtering = Boolean(query);
 
-  $("#works-count").textContent = data.obras.length;
+  const hiddenCount = data.obras.length - visibles(data).length;
+  $("#works-count").textContent = hiddenCount ? `${data.obras.length} · ${hiddenCount} ${hiddenCount === 1 ? "oculta" : "ocultas"}` : data.obras.length;
   $("#work-list").innerHTML = visible
     .map((o) => {
       const i = data.obras.indexOf(o);
@@ -188,7 +197,8 @@ function render() {
       const coverIdx = cover.indexOf(o.id);
       const coverTag = coverIdx === 0 ? '<span class="cover-tag">Portada</span>' : coverIdx > 0 ? '<span class="cover-tag">Portada lateral</span>' : "";
       const selected = state.editing?.id === o.id ? " is-selected" : "";
-      return `<li class="work${selected}" data-id="${esc(o.id)}" draggable="${!filtering}">
+      const hiddenCls = o.oculta ? " is-hidden" : "";
+      return `<li class="work${selected}${hiddenCls}" data-id="${esc(o.id)}" draggable="${!filtering}">
         <span class="grip" aria-hidden="true"><svg class="icon"><use href="#i-grip"/></svg></span>
         <button type="button" class="work-open" data-act="edit" aria-label="Editar ${t}">
           <img class="work-thumb" src="${esc(imgUrl(o.imagen.chico))}" alt="" width="${o.imagen.ancho}" height="${o.imagen.alto}" loading="lazy" decoding="async">
@@ -199,9 +209,10 @@ function render() {
         </button>
         <span class="work-flags">
           <button type="button" class="state-toggle" role="switch" aria-checked="${o.disponible}" data-act="toggle" aria-label="${t}: disponible">${o.disponible ? "Disponible" : "No disponible"}</button>
-          ${coverTag}
+          ${o.oculta ? '<span class="hidden-tag">Oculta en la web</span>' : coverTag}
         </span>
         <span class="work-actions">
+          <button type="button" class="icon-btn icon-btn-eye" data-act="hide" aria-label="${o.oculta ? "Mostrar" : "Ocultar"} ${t} en la web" title="${o.oculta ? "Mostrar en la web" : "Ocultar en la web"}"><svg class="icon" aria-hidden="true"><use href="#${o.oculta ? "i-eye-off" : "i-eye"}"/></svg></button>
           <button type="button" class="icon-btn" data-act="up" aria-label="Subir ${t}" ${filtering || i === 0 ? "disabled" : ""}><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
           <button type="button" class="icon-btn" data-act="down" aria-label="Bajar ${t}" ${filtering || i === data.obras.length - 1 ? "disabled" : ""}><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
           <button type="button" class="icon-btn icon-btn-danger" data-act="delete" aria-label="Quitar ${t}"><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg></button>
@@ -221,12 +232,13 @@ function render() {
 }
 
 function renderCover() {
-  const { portada, obras } = state.data;
+  const { portada } = state.data;
+  const obras = visibles(state.data);
   const ids = [portada.principal, portada.laterales?.[0], portada.laterales?.[1]];
   $$(".cover select").forEach((select) => {
     const slot = Number(select.dataset.slot);
     select.innerHTML = obras.map((o) => `<option value="${esc(o.id)}">${esc(o.titulo)}</option>`).join("");
-    select.value = ids[slot] && byId(ids[slot]) ? ids[slot] : "";
+    select.value = ids[slot] && obras.some((o) => o.id === ids[slot]) ? ids[slot] : "";
     const thumb = $(`.cover-thumb[data-slot="${slot}"]`);
     const obra = byId(select.value);
     thumb.replaceChildren();
@@ -263,6 +275,7 @@ $("#work-list").addEventListener("click", (e) => {
   if (act === "up" || act === "down") move(id, act === "up" ? -1 : 1, act);
   if (act === "delete") remove(id);
   if (act === "toggle") toggleAvailable(id);
+  if (act === "hide") toggleHidden(id);
 });
 
 function toggleAvailable(id) {
@@ -287,19 +300,43 @@ function move(id, delta, focusAct) {
   }
 }
 
+/* Si la obra estaba en la portada, ocupa su hueco la primera obra visible que no esté ya en ella. */
+function dropFromCover(id) {
+  const p = state.data.portada;
+  const ids = [p.principal, ...(p.laterales || [])];
+  if (!ids.includes(id)) return;
+  const replacement = visibles(state.data).find((o) => o.id !== id && !ids.includes(o.id));
+  const next = ids.map((x) => (x === id ? replacement?.id : x)).filter(Boolean);
+  state.data.portada = { principal: next[0] || "", laterales: next.slice(1) };
+}
+
+function toggleHidden(id) {
+  const obra = byId(id);
+  const portada = clone(state.data.portada);
+  if (obra.oculta) delete obra.oculta;
+  else {
+    obra.oculta = true;
+    dropFromCover(id);
+  }
+  if (state.editing?.id === id) f.oculta.checked = Boolean(obra.oculta);
+  render();
+  $(`.work[data-id="${CSS.escape(id)}"] [data-act="hide"]`)?.focus();
+  const coverMoved = JSON.stringify(portada) !== JSON.stringify(state.data.portada);
+  banner(
+    "info",
+    obra.oculta
+      ? `Ocultaste ${esc(label(obra))}. Deja de verse en la web cuando publiques, pero sigue aquí para mostrarla otra vez.${coverMoved ? " También salió de la portada." : ""}`
+      : `${esc(label(obra))} vuelve a verse en la web cuando publiques.`,
+  );
+}
+
 function remove(id) {
   const list = state.data.obras;
   const index = list.findIndex((o) => o.id === id);
   const obra = list[index];
   const portada = clone(state.data.portada);
   list.splice(index, 1);
-  const p = state.data.portada;
-  const ids = [p.principal, ...(p.laterales || [])];
-  if (ids.includes(id)) {
-    const replacement = list.find((o) => !ids.includes(o.id));
-    const next = ids.map((x) => (x === id ? replacement?.id : x)).filter(Boolean);
-    state.data.portada = { principal: next[0] || "", laterales: next.slice(1) };
-  }
+  dropFromCover(id);
   if (state.editing?.id === id) closeEditor();
   state.lastDeleted = { obra, index, portada };
   render();
@@ -363,6 +400,7 @@ const f = {
   tamano: $("#f-tamano"),
   anio: $("#f-anio"),
   disponible: $("#f-disponible"),
+  oculta: $("#f-oculta"),
   alt: $("#f-alt"),
 };
 
@@ -403,6 +441,7 @@ function openEditor(id) {
   f.tamano.value = obra?.tamano || "";
   f.anio.value = obra?.anio || String(new Date().getFullYear());
   f.disponible.checked = obra ? obra.disponible : true;
+  f.oculta.checked = Boolean(obra?.oculta);
   f.alt.value = obra?.alt || "";
   setPreview(obra ? imgUrl(obra.imagen.grande || obra.imagen.chico) : "");
   $("#drop-info").textContent = obra ? "" : "JPG, PNG o WebP. Se reduce sola para la web.";
@@ -543,11 +582,17 @@ form.addEventListener("submit", (e) => {
     const id = uniqueId(fields.titulo, taken);
     obra = { id, ...fields, imagen: storeImage(id, state.image) };
     state.data.obras.unshift(obra);
-    if (!state.data.portada.principal) state.data.portada.principal = id;
   } else {
     obra = byId(state.editing.id);
     Object.assign(obra, fields);
     if (state.image) obra.imagen = storeImage(obra.id, state.image);
+  }
+  if (f.oculta.checked) {
+    obra.oculta = true;
+    dropFromCover(obra.id);
+  } else {
+    delete obra.oculta;
+    if (!state.data.portada.principal) state.data.portada.principal = obra.id;
   }
   closeEditor();
   banner("info", `${isNew ? "Añadiste" : "Guardaste"} ${esc(label(obra))}. Sale en la web cuando pulses «Publicar cambios».`);

@@ -808,6 +808,27 @@ textarea:focus-visible {
 .cover-tag {
   font-weight: 650;
 }
+.hidden-tag {
+  padding: 0.125rem 0.375rem;
+  border: 1px dashed var(--ink);
+  font-weight: 650;
+}
+.work.is-hidden .work-thumb {
+  opacity: 0.35;
+  filter: grayscale(1);
+}
+.work.is-hidden .work-title,
+.work.is-hidden .work-meta {
+  color: var(--graphite);
+}
+.work.is-hidden .icon-btn-eye {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.work.is-hidden .icon-btn-eye:hover {
+  background: color-mix(in srgb, var(--ink) 82%, var(--paper));
+}
 .work-actions {
   display: flex;
   gap: 0.125rem;
